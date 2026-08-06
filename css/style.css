@@ -1,0 +1,12 @@
+/*breaking point*/
+
+#instructor img{
+    width: 100px;
+    background-color: rgb(164, 163, 161);
+}
+
+@media(min-width:768px){
+    .news-input{
+        width: 50%;
+    }
+}
